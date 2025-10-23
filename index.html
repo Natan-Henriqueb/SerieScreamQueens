@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Scream Queens</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #490303;
+      --text: #f1f5f9;
+      --muted: #ffffff;
+      --accent: #ff6b6b;
+      --card: rgb(220, 214, 214);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top left, rgba(255,107,107,0.06), transparent 20%),
+                  radial-gradient(circle at bottom right, rgba(79,70,229,0.05), transparent 30%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 2rem;
+      background: rgba(255,255,255,0.03);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    header nav a {
+      color: var(--muted);
+      margin-left: 1.2rem;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    header nav a:hover {
+      color: var(--accent);
+    }
+
+    .hero {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      height: 80vh;
+    }
+    .hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(50%);
+    }
+    .hero-content {
+      position: absolute;
+      text-align: center;
+      max-width: 800px;
+      padding: 0 1rem;
+    }
+    .hero-content h2 {
+      font-size: 3rem;
+      margin: 0 0 1rem;
+    }
+    .hero-content p {
+      color: var(--muted);
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+    }
+    .btn {
+      background: linear-gradient(90deg,var(--accent),#7c5cff);
+      color: white;
+      padding: 0.8rem 1.4rem;
+      border: none;
+      border-radius: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: opacity 0.2s;
+    }
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    .section {
+      width: min(1100px, 90%);
+      margin: 3rem auto;
+    }
+    .section h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .synopsis {
+      font-size: 1.05rem;
+      color: var(--muted);
+    }
+
+    .trailer {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-top: 1rem;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .cast {
+      display: flex;
+      gap: 1rem;
+      overflow-x: auto;
+      padding-bottom: 10px;
+    }
+    .cast::-webkit-scrollbar { height: 6px; }
+    .cast::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 10px; }
+
+    .actor {
+      background: var(--card);
+      border-radius: 10px;
+      padding: 0.5rem;
+      min-width: 140px;
+      text-align: center;
+    }
+    .actor img {
+      width: 100%;
+      border-radius: 8px;
+      height: 180px;
+      object-fit: cover;
+    }
+    .actor .name { font-weight: 600; margin-top: 0.4rem; }
+    .actor .role { font-size: 0.85rem; color: var(--muted); }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 2rem 0;
+      border-top: 1px solid rgb(85, 6, 6);
+    }
+
+    @media (max-width: 768px) {
+      .hero-content h2 { font-size: 2rem; }
+      .section { margin: 2rem auto; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Scream Queens</h1>
+    <nav>
+      <a href="#">Início</a>
+      <a href="#">Série</a>
+      <a href="#">Informações</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="capa.png" alt="Horizonte Sem Fim">
+    <div class="hero-content">
+      <h2>Scream Queens</h2>
+      <p>Onde o drama é mortal — e o estilo, obrigatório.</p>
+      <button class="btn">Assistir Trailer</button>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>Sinopse</h3>
+    <p class="Sinopse">
+        Uma mistura de terror, comédia e glamour, Scream Queens acompanha a vida caótica da irmandade Kappa Kappa Tau na Universidade Wallace. Quando uma série de assassinatos brutais começa a acontecer, as Chanels — lideradas pela cruel e carismática Chanel Oberlin — precisam sobreviver a golpes mortais enquanto dramas, segredos e rivalidades são levados ao extremo. Entre glamour, sarcasmo e sangue, ninguém está a salvo, e cada episódio revela um novo mistério assustadoramente hilário.
+    </p>
+  </section>
+
+  <section class="section">
+    <h3>Trailer Oficial</h3>
+    <div class="trailer">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/i6_LwI-hUms?si=qSfpRtIFN8vkSuJD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section class="section">
+    <h3>Elenco Principal</h3>
+    <div class="cast">
+      <div class="actor">
+        <img src="chanel oberlin imgg.png" alt="Ator 1">
+        <div class="name">Emma Roberts
+            </div>
+        <div class="role">Chanel Oberlin</div>
+      </div>
+      <div class="actor">
+        <img src="ariana.png" alt="Atriz 2">
+        <div class="name">Ariana Grande
+            </div>
+        <div class="role">Chanel N.º2</div>
+      </div>
+      <div class="actor">
+        <img src="fone.png" alt="Ator 3">
+        <div class="name">Billie Lourd
+             </div>
+        <div class="role">Chanel N.º3</div>
+      </div>
+      <div class="actor">
+        <img src="chanel 55.png" alt="Atriz 4">
+        <div class="name">Abigail Breslin</div>
+        <div class="role">Chanel N.º5</div>
+      </div>
+    </div>
+   
+  </section>
+
+  <section class="section">
+    <h3>Avaliações</h3>
+    <p style="color: var(--muted); font-size:1.05rem;">
+      ⭐ 7.6 / 10 — Um clássico cult de humor ácido e estilo único 
+      <br>“No reinado das Chanels, ninguém está seguro..”
+    </p>
+  </section>
+
+  <img src="subbcapa1.png">
+
+  <footer>
+    © 2025 CinemaWave — Todos os direitos reservados.
+  </footer>
+</body>
+</html>
